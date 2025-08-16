@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "99234189323",
+    "project_id": "yamifood-7faa3",
+    "storage_bucket": "yamifood-7faa3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:99234189323:android:f9f576eca5ec18d228b70e",
+        "android_client_info": {
+          "package_name": "com.arandas.yamifood_restaurant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzPBfoCn4OoB4CI2EWLxoROzEe1r-iOQ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
